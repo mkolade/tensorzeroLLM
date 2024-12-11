@@ -1,5 +1,7 @@
 from tensorzero import TensorZeroGateway
 
+import utils.transport
+import utils.session
 with TensorZeroGateway("http://localhost:3000") as client:
     inference_response = client.inference(
         function_name="generate_haiku",
